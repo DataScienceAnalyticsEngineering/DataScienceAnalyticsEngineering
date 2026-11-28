@@ -80,3 +80,15 @@ Building practical skills. Exploring data. Developing solutions.
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DataScienceAnalyticsEngineering&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DataScienceAnalyticsEngineering&layout=compact&theme=tokyonight&hide_border=true)
+
+## Portfolio
+
+**Featured Project:**
+
+[Equity Market Analytics & Portfolio Risk Assessment](https://github.com/DataScienceAnalyticsEngineering/equity-market-analytics)
+
+Python-based project covering stock market data analysis, portfolio optimization, risk assessment, and data visualization.
+
+## Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DataScienceAnalyticsEngineering)
